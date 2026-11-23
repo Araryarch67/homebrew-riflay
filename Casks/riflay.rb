@@ -5,10 +5,10 @@
 # A release without the macOS build (a failed macOS job) leaves the macOS sha256
 # unchecked, and its URL has nothing to fetch.
 cask "riflay" do
-  version "1.6.1"
+  version "1.8.1"
 
   on_macos do
-    sha256 "dfdee85aad4cfc14700b37aafb30de78f0ec85b63e5e90637695b365786ee90a" # Riflay-macos.dmg
+    sha256 "8287545a784b03951cc080c97cedde5efa1c4c958017bb4efc09b080db541808" # Riflay-macos.dmg
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-macos.dmg"
 
@@ -16,6 +16,7 @@ cask "riflay" do
 
     app "Riflay.app"
     binary "#{appdir}/Riflay.app/Contents/MacOS/riflay-cli"
+    binary "#{appdir}/Riflay.app/Contents/MacOS/riflay-tui"
 
     # Signed ad hoc, not notarized (no Apple Developer ID): without this, Gatekeeper
     # says the app "is damaged" on first start.
@@ -34,7 +35,7 @@ cask "riflay" do
     ]
   end
   on_linux do
-    sha256 "81b291cd97521a2b0ae119fca7f2ff110528b26ab7ab8f0e275ab420b7ca1216" # Riflay-linux-x86_64.AppImage
+    sha256 "576976c7992684539f3db55a7998ca52cfdb5e9691abb8545cddef5a03b071cc" # Riflay-linux-x86_64.AppImage
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-linux-x86_64.AppImage"
 
