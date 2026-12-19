@@ -8,7 +8,7 @@ cask "riflay" do
   version "2.2.3"
 
   on_macos do
-    sha256 "10496386eeb9a03bd129a1dbc87d730bf04f73873e59c026b305e3b29b0b8631" # Riflay-macos.dmg
+    sha256 "7f278d953061c2c926996ee0a5e07dc149680bded25e40d9208422a24c6e0b32" # Riflay-macos.dmg
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-macos.dmg"
 
@@ -35,7 +35,7 @@ cask "riflay" do
     ]
   end
   on_linux do
-    sha256 "aa1b592634f2bfa490e1f4a685f793dc515d78c5fc6c39b232220c23d457c431" # Riflay-x86_64.AppImage
+    sha256 "6e645ecaf98df5a55fe384bb1f16041055ce61faaa5df1ec22054f63062b886d" # Riflay-x86_64.AppImage
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-x86_64.AppImage"
 
