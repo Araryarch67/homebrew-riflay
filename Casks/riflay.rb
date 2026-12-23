@@ -35,7 +35,7 @@ cask "riflay" do
     ]
   end
   on_linux do
-    sha256 "225abc4d1f9982820c0294e331f916eb6e3696bf311ef198c643feb2a8518057" # Riflay-x86_64.AppImage
+    sha256 "bbff50c21935c729c4395c203c04d2ccf3a02e83a20f9cbe0fae26de2b23fcf5" # Riflay-x86_64.AppImage
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-x86_64.AppImage"
 
