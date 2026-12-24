@@ -5,10 +5,10 @@
 # A release without the macOS build (a failed macOS job) leaves the macOS sha256
 # unchecked, and its URL has nothing to fetch.
 cask "riflay" do
-  version "2.2.7"
+  version "2.2.8"
 
   on_macos do
-    sha256 "f5e64bc7382d3896e45c14f675fdc66f99d9650f47eba0b07b72aa2a09669ac0" # Riflay-macos.dmg
+    sha256 "cbaf14c688c71107620eabd15dccba754b476b92faa88ae347ad92f1f2b685ad" # Riflay-macos.dmg
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-macos.dmg"
 
@@ -35,7 +35,7 @@ cask "riflay" do
     ]
   end
   on_linux do
-    sha256 "968f41912532bf23a375129a3cddffbc6b8b948c1dba9f32921d293e410a00b9" # Riflay-x86_64.AppImage
+    sha256 "a235885b590bb4376fe26c332ec2e82a7ce5e00521af29e28637090a3304e936" # Riflay-x86_64.AppImage
 
     url "https://github.com/Araryarch67/Riflay/releases/download/v#{version}/Riflay-x86_64.AppImage"
 
